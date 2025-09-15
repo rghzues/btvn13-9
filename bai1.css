@@ -1,0 +1,30 @@
+table {
+    background:white;
+      width: 70%;
+      border-collapse: collapse;
+      margin: 20px auto;
+      font-family: Arial, sans-serif; 
+    }
+    th, td {
+      border: 1px solid #333;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: red;
+    }
+    caption {
+      caption-side: top;
+      font-weight: bold;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+    body{
+        background-color: aqua;
+    }
+    
+   @media (max-width: 768px) {
+        body{
+            background-color: yellow;
+        }
+   }

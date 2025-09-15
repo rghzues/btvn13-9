@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>table voi form</title>
+        <link rel="stylesheet" href="bai2.css">
+
+    </head>
+
+    <body>
+        
+        <table>
+            <caption> So luong lop con trong</caption>
+            <tr>
+                <th>Mon hoc</th>
+                <th>Thoi gian</th>
+                <th>Slot</th>
+                
+            </tr>
+
+            <tr>
+                <td> Toan</td>
+                <td> 9:30 ~ 11:30</td>
+                <td>33/50</td>
+            </tr>
+            <tr>
+                <td> Vat Ly</td>
+                <td> 18:30 ~ 20:30</td>
+                <td>14/50</td>
+            </tr>
+            <tr>
+                <td> Hoa</td>
+                <td> 8h toi ~ 20:00</td>
+                <td>49/50</td>
+            </tr>
+            
+        </table> <hr>
+        <h2> form dang ki</h2>
+            <form>
+                
+                <label for="fullname">Ho va ten</label><br>
+                <input type="text" id="name" name="name" placeholder="Nhap ten de" required><br>
+
+                <label for="Sdt">So dien thoai</label><br>
+                <input type="tel" id="sdt" name="sdt" placeholder="Nhap so dien thoai cua ban vao" required><br>
+
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" placeholder="Nhap email de" required><br>
+
+                <div class="checkbox-group">
+                <label>
+                Toán <input type="checkbox" value="Toan">
+                </label>
+                <label>
+                Lý <input type="checkbox" value="Vat Ly">
+                </label>
+                <label>
+                Hóa <input type="checkbox" value="Hoa">
+                </label>
+                </div>
+
+
+                <button type="submit">Gui</button> 
+            </form>
+
+    </body>
+</html>
